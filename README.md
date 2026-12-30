@@ -2,7 +2,7 @@
 
 # Gerador de propostas comerciais
 
-[![Testes](https://github.com/NullVulp/proposal-generator/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/proposal-generator/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/proposal-generator/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/proposal-generator/actions/workflows/testes.yml)
 
 Monte propostas comerciais a partir de **modelos** com seções e **variáveis** (`{{cliente}}`, `{{total}}`, `{{prazo}}`…), veja a **prévia ao vivo** e envie um **link**. O cliente lê a proposta, baixa o **PDF** e **aceita on-line** com nome e e-mail. O aceite guarda uma **impressão digital (SHA-256)** do conteúdo, para conferir depois que nada mudou. Uma proposta enviada não é editada: cada mudança vira uma **nova versão**.
 
